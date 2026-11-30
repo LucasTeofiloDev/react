@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <h1>Loja Top</h1>
+      </nav>
+    </header>
+    <main>
+      <section>
+        <h2>Cadastro</h2>
+
+        <form action="obrigado.html">
+          <div>
+            <label for="ctrl-name">Nome</label> <!-- Texto que vai aparecer proximo para vc -->
+            <input id="ctrl-name" name="name" type="text" placeholder="Digite seu nome" maxlength="20" />
+          </div>
+
+          <div>
+            <label for="ctrl-email">Email</label> <!-- Texto que vai aparecer proximo para vc -->
+            <input id="ctrl-email" name="email" type="text" placeholder="Digite seu email" maxlength="20" />
+          </div>
+
+          <div>
+            <label for="ctrl-password">Senha</label> <!-- Texto que vai aparecer proximo para vc -->
+            <input id="ctrl-password" name="password" type="password" placeholder="Digite seu senha" maxlength="20" />
+          </div>
+
+          <div>
+            <label for="ctrl-city">Cidade</label>
+            <select name="city" id="ctrl-city">
+              <option value="1">São Paulo</option>
+              <option value="2">Belo Horizonte</option>
+              <option value="3">Recife</option>
+              <option value="4">Goiânia</option>
+            </select>
+          </div>
+
+          <div>
+            <labe for="ctrl-level">Escolaridade</label>
+             <div>
+                  <input type="radio" name="level" id="ctrl-level-1">
+                  <label for="ctrl-level-1">Fundamental</label>
+                  <input type="radio" name="level" id="ctrl-level-1">
+                  <label for="ctrl-level-1">Medio</label>
+                  <input type="radio" name="level" id="ctrl-level-1">
+                  <label for="ctrl-level-1">Superior</label>
+                  
+             </div>
+
+             <div>
+              <label for="ctrl-languages">Liguagem que vc conhece</label>
+              <div id="ctrl-languages">
+                <input id="ctrl-languages-c#" name="c#" type="checkbox" >
+                <label for="ctrl-languages-c#">C#</label>
+                <input id="ctrl-languages-java" name="java" type="checkbox" >
+                <label for="ctrl-languages-java">Java</label>
+                <input id="ctrl-languages-js" name="js" type="checkbox" >
+                <label for="ctrl-languages-js">JS</label>
+              </div>
+             </div>
+            
+
+
+          </div>
+
+          <input type="submit" value="Enviar" />
+          <input type="reset" value="Apagar">
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

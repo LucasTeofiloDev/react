@@ -1,0 +1,4 @@
+Você vai aprender criar projeto ReactJS, componentização, TypeScript, 
+organizar um projeto ReactJS, rotas e navegação, 
+extrair características de um projeto Figma para um componente ReactJS, 
+configurar Bootstrap para acelerar o desenvolvimento de componentes.
